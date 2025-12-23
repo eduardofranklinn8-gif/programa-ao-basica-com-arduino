@@ -1,0 +1,7 @@
+/home/franklin/Downloads/sistemagestaoacademica/src/main/java/com/escola/sistemagestaoacademica/SistemagestaoacademicaApplication.java
+/home/franklin/Downloads/sistemagestaoacademica/src/main/java/com/escola/sistemagestaoacademica/controller/AlunoController.java
+/home/franklin/Downloads/sistemagestaoacademica/src/main/java/com/escola/sistemagestaoacademica/controller/CursoController.java
+/home/franklin/Downloads/sistemagestaoacademica/src/main/java/com/escola/sistemagestaoacademica/model/Aluno.java
+/home/franklin/Downloads/sistemagestaoacademica/src/main/java/com/escola/sistemagestaoacademica/model/Curso.java
+/home/franklin/Downloads/sistemagestaoacademica/src/main/java/com/escola/sistemagestaoacademica/repository/AlunoRepository.java
+/home/franklin/Downloads/sistemagestaoacademica/src/main/java/com/escola/sistemagestaoacademica/repository/CursoRepository.java
